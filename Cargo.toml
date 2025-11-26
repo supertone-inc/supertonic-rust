@@ -1,0 +1,20 @@
+[package]
+name = "supertonic"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "Supertonic - A Rust package for text-to-speech (TTS) functionality. This is an early placeholder release."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/yourusername/supertonic-rust"
+readme = "README.md"
+keywords = ["tts", "text-to-speech", "audio", "speech"]
+categories = ["multimedia::audio"]
+
+[dependencies]
+
+[dev-dependencies]
+
+[lib]
+name = "supertonic"
+path = "src/lib.rs"
+
